@@ -1,0 +1,24 @@
+//
+//  SongViewModel.swift
+//  S26W11List
+//
+//  Created by Student on 12/11/26.
+//
+import Foundation
+@Observable
+@MainActor
+final class SongViewModel{
+    private var model : SongModel
+    init(_ model: SongModel? = nil)
+    {
+        self.model = model ?? SongModel()
+    }
+    
+    var song: [Song] {model.songs}
+    
+    func addSong(_ song: Song)
+    {
+        model.addSong(song)
+    }
+    
+}
