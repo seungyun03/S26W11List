@@ -27,19 +27,25 @@ struct SongListView: View
     {
         List{
             ForEach(viewModel.songs){
-                song in
-                VStack(
-                    alignment: .leading,spacing: 16
-                )
-                {
-                    Text(song.title)
-                        .font(.headline)
-                        .foregroundStyle(.blue)
-                    Text(song.artisit)
-                        .font(.caption)
-                        .foregroundStyle(.gray)
-                }
+                song in SongItem(song : song)
             }
+        }
+    }
+}
+struct SongItem: View {
+    let song : Song
+    var body: some View
+    {
+        VStack(
+            alignment: .leading, spacing: 16
+        )
+        {
+            Text(song.title)
+                .font(.headline)
+                .foregroundStyle(.blue)
+            Text(song.artisit)
+                .font(.caption)
+                .foregroundStyle(.green)
         }
     }
 }
