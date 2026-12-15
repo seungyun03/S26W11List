@@ -14,16 +14,33 @@ struct ContentView: View {
     }
 struct SongListView: View
 {
+    @State private var viewModel = SongViewModel(
+        SongModel(songs:
+                 [
+                    Song(title: "집에 가고 싶다", artisit: "강승윤"),
+                    Song(title: "언제 갈 수 있을까", artisit: "강승윤"),
+                    Song(title: "종강 주세요", artisit: "강승윤")
+                 ])
+    )
+
     var body: some View
     {
         List{
-            Text("노래1")
-            Text("노래2")
-            Text("노래3")
-            Text("노래4")
+            ForEach(viewModel.songs){
+                song in
+                VStack(
+                    alignment: .leading,spacing: 16
+                )
+                {
+                    Text(song.title)
+                        .font(.headline)
+                        .foregroundStyle(.blue)
+                    Text(song.artisit)
+                        .font(.caption)
+                        .foregroundStyle(.gray)
+                }
+            }
         }
-        
-            
     }
 }
 

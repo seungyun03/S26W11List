@@ -14,7 +14,7 @@ final class SongViewModel{
         self.model = model ?? SongModel()
     }
     
-    var song: [Song] {model.songs}
+    var songs: [Song] {model.songs}
     
     func addSong(_ song: Song)
     {
