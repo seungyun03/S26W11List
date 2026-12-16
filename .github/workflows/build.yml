@@ -1,0 +1,11 @@
+name: iOS Simulator build
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build without signing
+        run: xcodebuild -project S26W11List.xcodeproj -scheme S26W11List -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
