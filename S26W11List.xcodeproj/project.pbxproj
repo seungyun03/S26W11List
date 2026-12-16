@@ -15,6 +15,26 @@
 "isa" = "PBXBuildFile";
 "fileRef" = "F96937EEA86C564B6826D0D4";
 };
+"FF41ED213545B727314E8D76" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "S26W11List/Model/Song.swift";
+"sourceTree" = "<group>";
+};
+"A2EDDE81B66BEC7ED128C49F" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "FF41ED213545B727314E8D76";
+};
+"416DBA68F60690C8D69F0F78" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "S26W11List/Model/SongModel.swift";
+"sourceTree" = "<group>";
+};
+"C4A19C5E3418243C46023903" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "416DBA68F60690C8D69F0F78";
+};
 "7E8DED20D809FA47D2FB74DB" = {
 "isa" = "PBXFileReference";
 "lastKnownFileType" = "sourcecode.swift";
@@ -24,6 +44,16 @@
 "4B60D310CA3A29996C3AB113" = {
 "isa" = "PBXBuildFile";
 "fileRef" = "7E8DED20D809FA47D2FB74DB";
+};
+"4B278902FE7A9132776ECEDA" = {
+"isa" = "PBXFileReference";
+"lastKnownFileType" = "sourcecode.swift";
+"path" = "S26W11List/ViewModel/SongViewModel.swift";
+"sourceTree" = "<group>";
+};
+"001BE4B22ECCA68520F82E3C" = {
+"isa" = "PBXBuildFile";
+"fileRef" = "4B278902FE7A9132776ECEDA";
 };
 "05FAC94380A70241F23780E7" = {
 "isa" = "PBXFileReference";
@@ -49,13 +79,13 @@
 };
 "64292B1C2B2E13EAD8788FC8" = {
 "isa" = "PBXGroup";
-"children" = ("F96937EEA86C564B6826D0D4","7E8DED20D809FA47D2FB74DB","05FAC94380A70241F23780E7","FBDC4F23F93125BBEEAE800C");
+"children" = ("F96937EEA86C564B6826D0D4","FF41ED213545B727314E8D76","416DBA68F60690C8D69F0F78","7E8DED20D809FA47D2FB74DB","4B278902FE7A9132776ECEDA","05FAC94380A70241F23780E7","FBDC4F23F93125BBEEAE800C");
 "sourceTree" = "<group>";
 };
 "BCE16DD0260827ECF338C787" = {
 "isa" = "PBXSourcesBuildPhase";
 "buildActionMask" = 2147483647;
-"files" = ("0AEF778E6CADBA30953A61F8","4B60D310CA3A29996C3AB113");
+"files" = ("0AEF778E6CADBA30953A61F8","A2EDDE81B66BEC7ED128C49F","C4A19C5E3418243C46023903","4B60D310CA3A29996C3AB113","001BE4B22ECCA68520F82E3C");
 "runOnlyForDeploymentPostprocessing" = 0;
 };
 "7561BFB015D8F536760CB671" = {
