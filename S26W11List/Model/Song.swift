@@ -1,7 +1,7 @@
 import Foundation
 
-struct Song {
-    let id: Int
+struct Song: Identifiable {
+    let id = UUID()
     let title: String
     let artist: String
 }
