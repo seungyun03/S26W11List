@@ -1,4 +1,3 @@
-// Initial Xcode-style app template. Student: 20230010.
 import SwiftUI
 struct ContentView: View {
     var body: some View {
